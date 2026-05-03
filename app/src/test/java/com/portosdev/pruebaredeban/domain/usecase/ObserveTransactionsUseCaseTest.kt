@@ -5,6 +5,7 @@ import com.google.common.truth.Truth.assertThat
 import com.portosdev.pruebaredeban.domain.model.Transaction
 import com.portosdev.pruebaredeban.domain.model.TransactionStatus
 import com.portosdev.pruebaredeban.domain.repository.PaymentRepository
+import com.portosdev.pruebaredeban.domain.usecases.ObserveTransactionsUseCase
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify

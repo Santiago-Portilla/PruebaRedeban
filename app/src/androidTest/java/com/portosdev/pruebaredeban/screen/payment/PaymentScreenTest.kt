@@ -1,4 +1,4 @@
-package com.portosdev.pruebaredeban.presentation.screen.payment
+package com.portosdev.pruebaredeban.screen.payment
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -11,6 +11,7 @@ import androidx.compose.ui.test.performClick
 import com.portosdev.pruebaredeban.core.PaymentOperationResult
 import com.portosdev.pruebaredeban.domain.model.Transaction
 import com.portosdev.pruebaredeban.domain.model.TransactionStatus
+import com.portosdev.pruebaredeban.presentation.screen.payment.PaymentScreen
 import com.portosdev.pruebaredeban.presentation.state.PaymentUiState
 import com.portosdev.pruebaredeban.presentation.ui.theme.PruebaRedebanTheme
 import org.junit.Rule

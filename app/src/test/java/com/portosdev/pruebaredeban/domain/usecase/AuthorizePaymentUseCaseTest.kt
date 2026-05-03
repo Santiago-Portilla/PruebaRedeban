@@ -5,6 +5,7 @@ import com.portosdev.pruebaredeban.core.PaymentOperationResult
 import com.portosdev.pruebaredeban.domain.model.Transaction
 import com.portosdev.pruebaredeban.domain.model.TransactionStatus
 import com.portosdev.pruebaredeban.domain.repository.PaymentRepository
+import com.portosdev.pruebaredeban.domain.usecases.AuthorizePaymentUseCase
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk

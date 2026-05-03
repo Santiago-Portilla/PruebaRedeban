@@ -17,7 +17,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.portosdev.pruebaredeban.presentation.screen.history.AnnulmentConfirmDialog
 import com.portosdev.pruebaredeban.presentation.screen.history.HistoryScreen
-import com.portosdev.pruebaredeban.presentation.screen.history.HistoryViewModel
+import com.portosdev.pruebaredeban.presentation.viewmodel.HistoryViewModel
 import com.portosdev.pruebaredeban.presentation.screen.payment.PaymentScreen
 import com.portosdev.pruebaredeban.presentation.viewmodel.PaymentViewModel
 
